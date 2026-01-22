@@ -1,0 +1,85 @@
+﻿<UserControl x:Class="ERP.Desktop.Views.SalesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel Margin="15">
+
+        <!-- Title -->
+        <TextBlock Text="Sales Invoice"
+                   FontSize="20"
+                   FontWeight="Bold"
+                   Margin="0,0,0,10"/>
+
+        <!-- Party Selection -->
+        <TextBlock Text="Party"/>
+        <ComboBox ItemsSource="{Binding Parties}"
+                  SelectedItem="{Binding SelectedParty, Mode=TwoWay}"
+                  DisplayMemberPath="Name"
+                  Height="30"
+                  Margin="0,5,0,5"/>
+
+        <!-- Outstanding -->
+        <TextBlock Text="{Binding Outstanding, StringFormat=Outstanding: ₹ {0:N2}}"
+                   Foreground="Red"
+                   FontWeight="Bold"
+                   Margin="0,0,0,10"/>
+
+        <!-- Invoice Items Grid -->
+        <DataGrid ItemsSource="{Binding InvoiceItems}"
+                  AutoGenerateColumns="False"
+                  CanUserAddRows="True"
+                  Margin="0,10"
+                  IsReadOnly="False">
+
+            <DataGrid.Columns>
+
+                <!-- Item Dropdown -->
+                <DataGridComboBoxColumn Header="Item"
+                SelectedItemBinding="{Binding Item, Mode=TwoWay}"
+                 ItemsSource="{Binding DataContext.Items,
+                  RelativeSource={RelativeSource AncestorType=UserControl}}"
+                  DisplayMemberPath="Name"/>
+
+
+                <!-- Qty -->
+                <DataGridTextColumn Header="Qty"
+                                    Binding="{Binding Qty, UpdateSourceTrigger=PropertyChanged}"
+                                    Width="80"/>
+
+                <!-- Rate -->
+                <DataGridTextColumn Header="Rate"
+                                    Binding="{Binding Rate, UpdateSourceTrigger=PropertyChanged}"
+                                    Width="100"/>
+
+                <!-- Calculated Columns -->
+                <DataGridTextColumn Header="Taxable"
+                                    Binding="{Binding TaxableAmount}"
+                                    IsReadOnly="True"
+                                    Width="120"/>
+
+                <DataGridTextColumn Header="CGST"
+                                    Binding="{Binding CGST}"
+                                    IsReadOnly="True"
+                                    Width="100"/>
+
+                <DataGridTextColumn Header="SGST"
+                                    Binding="{Binding SGST}"
+                                    IsReadOnly="True"
+                                    Width="100"/>
+
+                <DataGridTextColumn Header="IGST"
+                                    Binding="{Binding IGST}"
+                                    IsReadOnly="True"
+                                    Width="100"/>
+
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Save -->
+        <Button Content="Save Invoice"
+                Command="{Binding SaveInvoiceCommand}"
+                Height="40"
+                Margin="0,10,0,0"/>
+
+    </StackPanel>
+</UserControl>

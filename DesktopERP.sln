@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERP.Desktop", "ERP.Desktop\ERP.Desktop.csproj", "{FE14F2DC-3B9F-4DB1-A48D-81701E517316}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE14F2DC-3B9F-4DB1-A48D-81701E517316}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE14F2DC-3B9F-4DB1-A48D-81701E517316}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE14F2DC-3B9F-4DB1-A48D-81701E517316}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE14F2DC-3B9F-4DB1-A48D-81701E517316}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7DE9D60D-3AB7-4630-AF9E-7F732A88799B}
+	EndGlobalSection
+EndGlobal

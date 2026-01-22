@@ -1,0 +1,48 @@
+﻿<Window x:Class="ERP.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Desktop ERP"
+        Height="450"
+        Width="800"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <StackPanel Margin="20">
+
+            <TextBlock Text="ERP Dashboard"
+                       FontSize="20"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"/>
+
+            <Button Content="Party Master"
+        Margin="5"
+        Height="40"
+        Click="PartyMaster_Click"/>
+
+            <Button Content="Item Master"
+        Margin="5"
+        Height="40"
+        Click="ItemMaster_Click"/>
+
+            <Button Content="Sales Invoice"
+        Margin="5"
+        Height="40"
+        Click="SalesInvoice_Click"/>
+
+            <Button Content="Payment"
+        Margin="5"
+        Height="40"
+        Click="Payment_Click"/>
+
+            <Button Content="Reports"
+        Margin="5"
+        Height="40"
+        Click="Reports_Click"/>
+
+
+        </StackPanel>
+    </Grid>
+</Window>

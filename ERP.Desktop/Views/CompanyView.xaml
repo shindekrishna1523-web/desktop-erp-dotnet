@@ -1,0 +1,25 @@
+﻿<UserControl x:Class="ERP.Desktop.Views.CompanyView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel Margin="20">
+        <TextBlock Text="Company Master"
+                   FontSize="18"
+                   FontWeight="Bold"
+                   Margin="0,0,0,15"/>
+
+        <TextBox Text="{Binding Name}" Margin="5" Height="30"
+                 ToolTip="Company Name"/>
+
+        <TextBox Text="{Binding GSTIN}" Margin="5" Height="30"
+                 ToolTip="GSTIN"/>
+
+        <TextBox Text="{Binding StateCode}" Margin="5" Height="30"
+                 ToolTip="State Code"/>
+
+        <Button Content="Save Company"
+                Command="{Binding SaveCommand}"
+                Height="40"
+                Margin="10"/>
+    </StackPanel>
+</UserControl>

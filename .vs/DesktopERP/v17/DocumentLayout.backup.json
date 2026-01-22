@@ -1,0 +1,1015 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DesktopERP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\gstreportview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\gstreportview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\viewmodels\\gstreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\viewmodels\\gstreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\gstreportview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\gstreportview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\dtos\\gstreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\dtos\\gstreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\companyview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\companyview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\viewmodels\\companyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\viewmodels\\companyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\services\\salesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\services\\salesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\erpdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\erpdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\entities\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\entities\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\saleswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\saleswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\itemwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\itemwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\partywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\partywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\paymentwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\paymentwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\reportswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\reportswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\saleswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\saleswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\paymentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\paymentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\itemwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\itemwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\viewmodels\\itemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\viewmodels\\itemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\viewmodels\\partyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\viewmodels\\partyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\viewmodels\\salesreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\viewmodels\\salesreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\viewmodels\\salesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\viewmodels\\salesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\partyview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\partyview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\partyview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\partyview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\outstandingreportview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\outstandingreportview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\outstandingreportview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\outstandingreportview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\itemview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\itemview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\itemview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\itemview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\reportswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\reportswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\partywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\partywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\salesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\salesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\salesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\salesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\entities\\salesinvoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\entities\\salesinvoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\entities\\salesinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\entities\\salesinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\viewmodels\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\viewmodels\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\services\\partyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\services\\partyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\paymentview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\paymentview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\entities\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\entities\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\salesreportview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\salesreportview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\paymentview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\paymentview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\entities\\ledgerentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\entities\\ledgerentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\dtos\\salesreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\dtos\\salesreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\viewmodels\\outstandingreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\viewmodels\\outstandingreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\dtos\\outstandingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\dtos\\outstandingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\views\\salesreportview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\views\\salesreportview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\erp.desktop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\erp.desktop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\entities\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\entities\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\migrations\\20260121114216_addpartystatecode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\migrations\\20260121114216_addpartystatecode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\migrations\\20260121075639_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\migrations\\20260121075639_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121075455_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ERP.Desktop\\Migrations\\20260121075455_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121074917_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ERP.Desktop\\Migrations\\20260121074917_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\data\\entities\\ledger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\data\\entities\\ledger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\migrations\\20260122090813_addcompanymaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\migrations\\20260122090813_addcompanymaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\migrations\\20260121193753_addsalesgst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\migrations\\20260121193753_addsalesgst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|d:\\desktoperp\\erp.desktop\\migrations\\20260121113402_addgstcolumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14F2DC-3B9F-4DB1-A48D-81701E517316}|ERP.Desktop\\ERP.Desktop.csproj|solutionrelative:erp.desktop\\migrations\\20260121113402_addgstcolumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 207,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GSTReportView.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\GSTReportView.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\GSTReportView.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\GSTReportView.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\GSTReportView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T13:02:09.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GSTReportDto.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\DTOs\\GSTReportDto.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\DTOs\\GSTReportDto.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\DTOs\\GSTReportDto.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\DTOs\\GSTReportDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:51:19.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CompanyView.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\CompanyView.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\CompanyView.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\CompanyView.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\CompanyView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-22T09:21:00.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CompanyViewModel.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\CompanyViewModel.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ViewModels\\CompanyViewModel.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\CompanyViewModel.cs",
+              "RelativeToolTip": "ERP.Desktop\\ViewModels\\CompanyViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T09:19:58.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:32:16.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GSTReportViewModel.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\GSTReportViewModel.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ViewModels\\GSTReportViewModel.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\GSTReportViewModel.cs",
+              "RelativeToolTip": "ERP.Desktop\\ViewModels\\GSTReportViewModel.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:52:50.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GSTReportView.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\GSTReportView.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\GSTReportView.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\GSTReportView.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\GSTReportView.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwBsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:02:43.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20260122090813_AddCompanyMaster.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260122090813_AddCompanyMaster.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Migrations\\20260122090813_AddCompanyMaster.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260122090813_AddCompanyMaster.cs",
+              "RelativeToolTip": "ERP.Desktop\\Migrations\\20260122090813_AddCompanyMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T09:08:13.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SalesService.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Services\\SalesService.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Services\\SalesService.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Services\\SalesService.cs",
+              "RelativeToolTip": "ERP.Desktop\\Services\\SalesService.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAmwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:41:32.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ERPDbContext.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\ERPDbContext.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\ERPDbContext.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\ERPDbContext.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\ERPDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:53:19.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Company.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\Company.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\Entities\\Company.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\Company.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\Entities\\Company.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:39:20.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SalesWindow.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\SalesWindow.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesWindow.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\SalesWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:21:20.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PartyWindow.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\PartyWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\PartyWindow.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\PartyWindow.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\PartyWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:25:53.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ItemWindow.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\ItemWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\ItemWindow.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\ItemWindow.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\ItemWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:49:18.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReportsWindow.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\ReportsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\ReportsWindow.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\ReportsWindow.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\ReportsWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:32:08.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentWindow.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\PaymentWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\PaymentWindow.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\PaymentWindow.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\PaymentWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:24:54.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SalesWindow.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesWindow.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\SalesWindow.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesWindow.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\SalesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T12:20:50.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentWindow.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\PaymentWindow.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\PaymentWindow.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\PaymentWindow.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\PaymentWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T12:21:46.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ItemWindow.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\ItemWindow.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\ItemWindow.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\ItemWindow.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\ItemWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T12:17:57.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "ERP.Desktop\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:48:22.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ItemViewModel.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\ItemViewModel.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ViewModels\\ItemViewModel.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\ItemViewModel.cs",
+              "RelativeToolTip": "ERP.Desktop\\ViewModels\\ItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:05:08.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PartyViewModel.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\PartyViewModel.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ViewModels\\PartyViewModel.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\PartyViewModel.cs",
+              "RelativeToolTip": "ERP.Desktop\\ViewModels\\PartyViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:01:48.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SalesReportViewModel.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\SalesReportViewModel.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ViewModels\\SalesReportViewModel.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\SalesReportViewModel.cs",
+              "RelativeToolTip": "ERP.Desktop\\ViewModels\\SalesReportViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T16:27:35.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SalesViewModel.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\SalesViewModel.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ViewModels\\SalesViewModel.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\SalesViewModel.cs",
+              "RelativeToolTip": "ERP.Desktop\\ViewModels\\SalesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:08:46.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PartyView.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\PartyView.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\PartyView.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\PartyView.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\PartyView.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:51:10.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PartyView.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\PartyView.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\PartyView.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\PartyView.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\PartyView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T09:00:09.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OutstandingReportView.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\OutstandingReportView.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\OutstandingReportView.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\OutstandingReportView.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\OutstandingReportView.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:03:23.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OutstandingReportView.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\OutstandingReportView.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\OutstandingReportView.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\OutstandingReportView.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\OutstandingReportView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T13:03:04.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ItemView.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\ItemView.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\ItemView.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\ItemView.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\ItemView.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:40:30.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ItemView.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\ItemView.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\ItemView.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\ItemView.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\ItemView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T09:03:56.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ReportsWindow.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\ReportsWindow.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\ReportsWindow.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\ReportsWindow.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\ReportsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T12:22:25.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PartyWindow.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\PartyWindow.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\PartyWindow.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\PartyWindow.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\PartyWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T12:17:20.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SalesView.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesView.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\SalesView.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesView.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\SalesView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T09:06:32.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SalesView.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesView.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\SalesView.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesView.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\SalesView.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T17:19:51.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SalesInvoiceItem.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\SalesInvoiceItem.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\Entities\\SalesInvoiceItem.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\SalesInvoiceItem.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\Entities\\SalesInvoiceItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:43:17.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SalesInvoice.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\SalesInvoice.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\Entities\\SalesInvoice.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\SalesInvoice.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\Entities\\SalesInvoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:42:37.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "20260121193753_AddSalesGST.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121193753_AddSalesGST.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Migrations\\20260121193753_AddSalesGST.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121193753_AddSalesGST.cs",
+              "RelativeToolTip": "ERP.Desktop\\Migrations\\20260121193753_AddSalesGST.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T19:37:54.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PaymentViewModel.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\PaymentViewModel.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ViewModels\\PaymentViewModel.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\PaymentViewModel.cs",
+              "RelativeToolTip": "ERP.Desktop\\ViewModels\\PaymentViewModel.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAwwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:11:58.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PartyService.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Services\\PartyService.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Services\\PartyService.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Services\\PartyService.cs",
+              "RelativeToolTip": "ERP.Desktop\\Services\\PartyService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:38:38.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PaymentView.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\PaymentView.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\PaymentView.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\PaymentView.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\PaymentView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T09:09:58.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Services\\PaymentService.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Services\\PaymentService.cs",
+              "RelativeToolTip": "ERP.Desktop\\Services\\PaymentService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:13:07.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Party.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\Party.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\Entities\\Party.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\Party.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\Entities\\Party.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:41:21.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SalesReportView.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesReportView.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\SalesReportView.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesReportView.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\SalesReportView.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:01:02.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PaymentView.xaml.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\PaymentView.xaml.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\PaymentView.xaml.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\PaymentView.xaml.cs",
+              "RelativeToolTip": "ERP.Desktop\\Views\\PaymentView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T17:20:23.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "LedgerEntry.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\LedgerEntry.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\Entities\\LedgerEntry.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\LedgerEntry.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\Entities\\LedgerEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:44:12.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Services\\ReportService.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Services\\ReportService.cs",
+              "RelativeToolTip": "ERP.Desktop\\Services\\ReportService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAjwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:15:45.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "SalesReportDto.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\DTOs\\SalesReportDto.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\DTOs\\SalesReportDto.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\DTOs\\SalesReportDto.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\DTOs\\SalesReportDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:44:13.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "OutstandingReportViewModel.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\OutstandingReportViewModel.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ViewModels\\OutstandingReportViewModel.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\OutstandingReportViewModel.cs",
+              "RelativeToolTip": "ERP.Desktop\\ViewModels\\OutstandingReportViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:15:00.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "OutstandingDto.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\DTOs\\OutstandingDto.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\DTOs\\OutstandingDto.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\DTOs\\OutstandingDto.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\DTOs\\OutstandingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:12:10.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "SalesReportView.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesReportView.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Views\\SalesReportView.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Views\\SalesReportView.xaml",
+              "RelativeToolTip": "ERP.Desktop\\Views\\SalesReportView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T13:00:30.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ERP.Desktop.csproj",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ERP.Desktop.csproj",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ERP.Desktop.csproj",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ERP.Desktop.csproj",
+              "RelativeToolTip": "ERP.Desktop\\ERP.Desktop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T08:47:05.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\Branch.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\Entities\\Branch.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\Branch.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\Entities\\Branch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:39:56.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20260121114216_AddPartyStateCode.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121114216_AddPartyStateCode.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Migrations\\20260121114216_AddPartyStateCode.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121114216_AddPartyStateCode.cs",
+              "RelativeToolTip": "ERP.Desktop\\Migrations\\20260121114216_AddPartyStateCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:42:17.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "20260121113402_AddGSTColumns.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121113402_AddGSTColumns.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Migrations\\20260121113402_AddGSTColumns.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121113402_AddGSTColumns.cs",
+              "RelativeToolTip": "ERP.Desktop\\Migrations\\20260121113402_AddGSTColumns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:34:02.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Helpers\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Helpers\\RelayCommand.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Helpers\\RelayCommand.cs",
+              "RelativeToolTip": "ERP.Desktop\\Helpers\\RelayCommand.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:50:49.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20260121075639_InitialCreate.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121075639_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Migrations\\20260121075639_InitialCreate.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121075639_InitialCreate.cs",
+              "RelativeToolTip": "ERP.Desktop\\Migrations\\20260121075639_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:56:39.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20260121075455_InitialCreate.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121075455_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Migrations\\20260121075455_InitialCreate.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121075455_InitialCreate.cs",
+              "RelativeToolTip": "ERP.Desktop\\Migrations\\20260121075455_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:54:56.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "20260121074917_InitialCreate.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121074917_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Migrations\\20260121074917_InitialCreate.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Migrations\\20260121074917_InitialCreate.cs",
+              "RelativeToolTip": "ERP.Desktop\\Migrations\\20260121074917_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:49:17.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Item.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\Item.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\Entities\\Item.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\Item.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\Entities\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:42:05.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Ledger.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\Ledger.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\Data\\Entities\\Ledger.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\Data\\Entities\\Ledger.cs",
+              "RelativeToolTip": "ERP.Desktop\\Data\\Entities\\Ledger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:40:34.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "ERP.Desktop\\ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "ERP.Desktop\\ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T09:35:20.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\DesktopERP\\ERP.Desktop\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ERP.Desktop\\MainWindow.xaml",
+              "ToolTip": "D:\\DesktopERP\\ERP.Desktop\\MainWindow.xaml",
+              "RelativeToolTip": "ERP.Desktop\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T07:32:18.873Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
